@@ -9,4 +9,4 @@ def shutdown():
        if "windows" in sistema:
           os.system("shutdown /s /t 0 ")
         elif "linux" in sistema or "darwin" in sistema:
-          os.system("shutdown /s /t 0 ")
+          os.system("shutdown now")
